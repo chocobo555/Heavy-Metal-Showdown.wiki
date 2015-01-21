@@ -6,21 +6,22 @@
 **Design/programing**
 
 **GUI**
+
 Menu
-	Start
-		load out screen
-	Options screen
-	quit button
+Start
+load out screen
+Options screen
+quit button
 
 Pause Screen
-	Resume
-	options
-	Quit
+Resume
+options
+Quit
 
 Match Over screen
-	Quit
-	return to menu
-	replay
+Quit
+return to menu
+replay
 
 **Movement (programmed from scratch)**
 
