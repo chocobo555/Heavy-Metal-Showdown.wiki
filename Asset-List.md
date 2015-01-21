@@ -1,9 +1,9 @@
-**Prototype 1 Asset List**
-**Baseline for a majority of assets will be 4 items**
+**Prototype 1 Asset List**  
+**Baseline for a majority of assets will be 4 items**  
 
-**luxury assets will be italicized**
+**luxury assets will be italicized**  
 
-**Design/programing**
+**Design/programing**  
 
 **GUI**
 
