@@ -23,8 +23,10 @@ Match Over screen
 	replay
 
 **Movement (programmed from scratch)**
-	(Movement will be standardized)
-	incremental movement changes
+
+(Movement will be standardized)
+
+incremental movement changes
 
 Jury Rigging (Mechanic of mechs getting more powerful the more they are damaged)
 
