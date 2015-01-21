@@ -10,19 +10,19 @@
 Menu
 
 Start  
-load out screen
-Options screen
-quit button
+load out screen  
+Options screen  
+quit button  
 
-Pause Screen
-Resume
-options
-Quit
+Pause Screen  
+Resume  
+options  
+Quit  
 
-Match Over screen
-Quit
-return to menu
-replay
+Match Over screen  
+Quit  
+return to menu  
+replay  
 
 **Movement (programmed from scratch)**
 
@@ -32,49 +32,49 @@ incremental movement changes
 
 Jury Rigging (Mechanic of mechs getting more powerful the more they are damaged)
 
-shooting
+shooting  
 4 Weapons
 
-missiles (voosh, and boom)
-advantage: splash damage (scaling dmg from center), good power
-disadvantage: predictable, slow projectile speed 
+missiles (voosh, and boom)  
+advantage: splash damage (scaling dmg from center), good power  
+disadvantage: predictable, slow projectile speed   
 
-short delay, then fire
-splash damage
-automatic, slow fire rate	
+short delay, then fire  
+splash damage  
+automatic, slow fire rate	  
 
-laser (pew pew)
-advantage: aoe dmg, close range stronk
-disadvantage: pitiful range, slow fire rate
+laser (pew pew)  
+advantage: aoe dmg, close range stronk  
+disadvantage: pitiful range, slow fire rate  
 
-Shotgun
-large amounts of spread
+Shotgun  
+large amounts of spread  
 
-bullets (MOAR dakka)
-advantage: god tier fire rate
-disadvantage: overheating some loss of accuracy over distance
+bullets (MOAR dakka)  
+advantage: god tier fire rate  
+disadvantage: overheating some loss of accuracy over distance  
 
-fast fire rate, low damage
-no charge 
-high heat buildup
-moderately low spread
+fast fire rate, low damage  
+no charge   
+high heat buildup  
+moderately low spread  
 
-beam (buzz and/or hum)
-advantage
-disadvantage
+beam (buzz and/or hum)  
+advantage  
+disadvantage  
 
 
-Overheating mechanic
-Controller compatibility
+Overheating mechanic  
+Controller compatibility  
 
 **Art**
 
  mech 
-possibly recoloring the same mech
-damage stages (mechs will lose parts the lower their health is)
-will be decently sized
+possibly recoloring the same mech  
+damage stages (mechs will lose parts the lower their health is)  
+will be decently sized  
  
-1 map
+1 map  
 will have 3 lanes
 
 
@@ -90,34 +90,34 @@ Mech movement animation
 
 **Sound**
 
-Music
+Music  
 send Matt shit you like
 
 Sound Effects
 
-weapon sounds
-firing sounds for each weapon
-shotgun reloading
-laser/gatling overheating
+weapon sounds  
+firing sounds for each weapon  
+shotgun reloading  
+laser/gatling overheating  
 	
 
-Moving sound (wait for animations)
-heavy move sounds
-light move sound
+Moving sound (wait for animations)  
+heavy move sounds  
+light move sound  
 
-GUI Sound
-Menu
-Start
-loud out screen
-Options screen
-quit button
+GUI Sound  
+Menu  
+Start  
+loud out screen  
+Options screen  
+quit button  
 
-Pause Screen
-Resume
-options
-Quit
+Pause Screen  
+Resume  
+options  
+Quit  
 
-Match Over screen
-Quit
-return to menu
-replay
+Match Over screen  
+Quit  
+return to menu  
+replay  
